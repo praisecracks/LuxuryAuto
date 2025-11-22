@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+body {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.kode-mono {
+  font-family: "Kode Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 700; /* or 400 depending on what look you want */
+  font-style: normal;
+}
+
+/* index.css — append */
+
+@keyframes slow-rotate {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+@keyframes slow-rotate-rev {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+
+/* utility classes used in components */
+.animate-slow-rotate {
+  animation: slow-rotate 45s linear infinite;
+  transform-origin: 50% 50%;
+}
+.animate-slow-rotate-rev {
+  animation: slow-rotate-rev 58s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+/* optional: stronger hero text glow on premium mode */
+.text-glow {
+  text-shadow: 0 6px 30px rgba(255, 200, 30, 0.12);
+}
